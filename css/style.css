@@ -1,6 +1,4 @@
-*{
-    box-sizing: border-box;
-}
+
 body{
     margin:0;
     font-family:Georgia,serif;
@@ -65,4 +63,41 @@ nav ul li a:hover{
     display:flex;
     flex-direction: column;
     align-items:flex-start;
+    gap: 12px;
+}
+.logo{
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.tagline{
+    font-size: 14px;
+    color: #b08d57;
+    margin: 0;
+    font-style: italic;
+    letter-spacing: 1px;
+
+}
+.hero{
+    width: 100%;
+    overflow: hidden;
+}
+.hero-image{
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+.shop-button{
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    padding: 15px 35px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    background-color: #c6a15b;
+    color: white;
+    border-radius: 8px;
 }
