@@ -141,3 +141,35 @@ nav ul li a:hover{
 body{
     overflow-x: hidden;
 }
+.about{
+    padding:50px 80px;
+    text-align:center;
+background-color:white;
+}
+.about h2{
+    color:#4b3028;
+    font: size 32px;
+}
+.about p{
+    color:#666;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin:20px auto;
+}
+.contact{
+    padding:50px 30px;
+    text-align:center;
+    background-color: #f7f1e8;
+}
+.contact h2{
+    color:#4b3028;
+}
+.contact p{
+    color:#666;
+    font-size: 16px;
+    line-height: 1.8;
+}
+.contact-details{
+    margin:25px auto;
+}
