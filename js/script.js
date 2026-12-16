@@ -1,4 +1,5 @@
 console.log("javascript connected successfully");
+
 let cart=[];
 const buttons=
 document.querySelectorAll(".add-to-cart");
@@ -16,3 +17,22 @@ buttons.forEach(function(button){
     });
 
 });
+const music=document.getElementById("bgMusic");
+const button =document.getElementById("musicButton");
+function togglemusic(){
+    if(music.paused){
+        music.play()
+        .then(()=>{
+            button.innerHTML="🔊pause Music";
+        })
+        .catch(error =>{
+            alert("audio coudn't play");
+            console.log(error);
+        });
+        
+    }else{
+        music.pause();
+        button.innerHTML="🔇play Music";
+  
+    }
+}
